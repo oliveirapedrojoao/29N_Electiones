@@ -1,4 +1,4 @@
-# O que está escrito
+# 29N- España
 
 Uma leitura interativa dos programas das eleições gerais espanholas de
 **29 de novembro de 2026**: as palavras que cada partido escolhe, os
